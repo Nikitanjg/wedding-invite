@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приглашение на свадьбу</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="hero">
+    <div class="overlay"></div>
+
+    <div class="card fade-in">
+        <h1>Приглашение<br>на свадьбу</h1>
+
+        <p class="intro">Дорогие друзья и близкие!</p>
+
+        <p>
+            С радостью сообщаем, что наши сердца объединились,
+            и мы готовы начать новый путь вместе.
+        </p>
+
+        <p class="highlight">
+            Приглашаем вас разделить с нами
+            этот счастливый день!
+        </p>
+
+        <div class="names">
+            <p><strong>Жених:</strong> Никита Лапенко</p>
+            <p><strong>Невеста:</strong> Яра Лапенко</p>
+        </div>
+
+        <div class="details">
+            <p><strong>Дата:</strong> <span id="date">20.07.2026</span></p>
+            <p><strong>Время:</strong> 15:00</p>
+            <p><strong>Место:</strong> Ресторан «Сад», Минск</p>
+        </div>
+
+        <!-- Таймер -->
+        <div class="timer">
+            <div><span id="days">0</span><small>дней</small></div>
+            <div><span id="hours">0</span><small>часов</small></div>
+            <div><span id="minutes">0</span><small>мин</small></div>
+        </div>
+
+        <!-- Кнопки -->
+        <div class="buttons">
+            <a class="btn" href="https://maps.google.com/?q=Ресторан+Сад+Минск" target="_blank">
+                📍 Построить маршрут
+            </a>
+
+            <a class="btn secondary" id="calendarBtn">
+                📅 Добавить в календарь
+            </a>
+        </div>
+
+        <p class="footer">
+            Будем очень рады видеть вас
+            и вместе создать незабываемые воспоминания!
+        </p>
+
+        <p class="signature">
+            С любовью,<br>Никита и Яра
+        </p>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

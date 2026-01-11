@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Playfair Display', serif;
+    background: #000;
+}
+
+/* Фон */
+.hero {
+    min-height: 100vh;
+    background: url("photo.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,.5);
+}
+
+/* Карточка */
+.card {
+    position: relative;
+    z-index: 2;
+    width: 92%;
+    max-width: 380px;
+    padding: 24px;
+    background: rgba(255,255,255,.14);
+    backdrop-filter: blur(8px);
+    border-radius: 22px;
+    text-align: center;
+    color: #fff;
+}
+
+/* Анимация */
+.fade-in {
+    animation: fade 1.5s ease forwards;
+}
+
+@keyframes fade {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 36px;
+    margin-bottom: 16px;
+}
+
+p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.highlight {
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.names, .details {
+    margin: 14px 0;
+}
+
+/* Таймер */
+.timer {
+    display: flex;
+    justify-content: space-around;
+    margin: 16px 0;
+}
+
+.timer span {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.timer small {
+    display: block;
+    font-size: 12px;
+}
+
+/* Кнопки */
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 14px 0;
+}
+
+.btn {
+    padding: 12px;
+    background: #fff;
+    color: #000;
+    text-decoration: none;
+    border-radius: 14px;
+    font-weight: 600;
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+}
+
+.signature {
+    margin-top: 18px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 22px;
+}
